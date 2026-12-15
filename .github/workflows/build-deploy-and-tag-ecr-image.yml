@@ -10,8 +10,8 @@ permissions: {}
 jobs:
   ecr-build:
     permissions:
-      id-token: write  # AWS OIDC role assumption
-      contents: write  # push new git version tag
+      id-token: write
+      contents: write
     uses: nationalarchives/da-tre-github-actions/.github/workflows/docker-build-and-ecr-deploy-using-code-artifact.yml@69b7846c88cd4bd7829dac376992df3a82f103e9 # 0.0.99
     with:
       docker_image_name: 'tre-dlq-slack-alerts'
